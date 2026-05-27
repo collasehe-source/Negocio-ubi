@@ -1,0 +1,74 @@
+
+
+<!-- Banner Principal -->
+<div class="swiper mainBanner">
+    <div class="swiper-wrapper">
+        
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+            <a href="tu-enlace-aqui.html" class="banner-link">
+                <img src="banner/contraviolencia.jpg" alt="Oferta 1">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>PREFECO contra la violencia</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="banner/orgulloso.png" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Orgullosamente PREFECO</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="banner/preinscripciones.jpg" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Preinscripciones</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Controles -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+</div>
+        
+      <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+    const swiper = new Swiper('.mainBanner', {
+        loop: true,               // Infinito
+        spaceBetween: 0,          // Sin espacio entre slides
+        autoplay: {
+            delay: 4000,          // Cambia cada 4 segundos
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        // Efecto de transición elegante
+        speed: 800,
+    });
+</script>
+<style>
+    

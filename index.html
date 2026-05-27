@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JKLG8PFBNH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JKLG8PFBNH');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación con divs</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-bold-straight/css/uicons-bold-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <!-- COLOCA TU LOGO AQUÍ -->
+                <a href="index.html">
+                    <img src="img/logo.webp"  alt="Coloca tu logo aquí">
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-bs-login-lock"></i>Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-sr-customer-care"></i>Servicios ▾</a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Paleta</a></li>
+                            <li><a href="#">Dale</a></li>
+                            <li><a href="#">Helado</a></li>
+                        </ul>
+                    </li>
+                   
+
+                    <li><a href="#">Proyectados</a></li>
+                    <li><a href="#">Apresurate y compra</a></li>
+                    <li><a href="Login/login.1.html" class="btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<!-- Banner Principal -->
+<div class="swiper mainBanner">
+    <div class="swiper-wrapper">
+        
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+            <a href="tu-enlace-aqui.html" class="banner-link">
+     <img src="img/Helado 1.png" alt="Oferta 1">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Heladitos</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="img/Helado 2.png" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Helados de napolitano</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="img/Helado 3.png" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Mas helado</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="img/Helado 4.png" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Servido en plato</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 5 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="img/Helado 5.png" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Mas helado por conos</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 6 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="img/Helado 6.png" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Helados naturales</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Controles -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+</div>
+        
+    <main class="container" style="padding: 100px 0;">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Maquetación con divs</h1>
+        <p style="font-size: 1.2rem; max-width: 600px;">Compra algo porfavor estamos en bancarrota plis comprame una paleta o un helado haslo por los niños</p>
+        <!-- SECCIÓN DE NOTICIAS Y EVENTOS -->
+        <section class="seccion-info">
+            
+            <!-- FILA DE 2 CUADROS (Noticias Destacadas) -->
+            <h2 class="titulo-seccion">Notibreve</h2>
+            <div class="contenedor-dos">
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder">aqui va la imagen</div>
+                    <img src="img/mapache mamalon.jpg" alt="media-container">
+                    <h3>Hasta al mapache le gusta siquesi</h3>
+                    <p>Compra como este bonito mapache</p>
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+                <div class="cuadro cuadro-grande">
+                    <img src="img/mapache ft.jpg" alt="">
+                    <div class="imagen-placeholder">aqui va la imagen</div>
+                    <h3>Mundialito 2026</h3>
+                    <p>Mira un mapache jugando al fuchibol waoh</p>
+                    
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+            </div>
+
+            <!-- FILA DE 3 CUADROS (Eventos o Info Rápida) -->
+            <h2 class="titulo-seccion">Próximos Eventos</h2>
+            <div class="contenedor-tres">
+    <!-- Cuadro con Imagen -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/mapache musicquero.jpg" alt="">
+        </div>
+        <h4>Mapache con buen gusto en Jose Jose</h4>
+        <p>Ha de estar escuchando "Gotas de fuego"</p>
+    </div>
+
+    <!-- Cuadro con Video -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <video controls>
+                <source src="video/YTDown_YouTube_Viral-dos-mapaches-fingen-ser-estatuas-a_Media_zBti5hrkkV8_001_360p.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+        </div>
+        <h4>Mapache asustadillo eh</h4>
+        <p>20 de Mayo - 04:00 PM</p>
+    </div>
+
+    <!-- Cuadro con Info Rápida (Solo texto si quieres) -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/Mapache obespo.jpg" alt="Evento">
+        </div>
+        <h4>Como la polla... digo comio mucha fruta eh</h4>
+        <p>Aqui andamos que aca nos puso la vida</p>
+    </div>
+</div>
+</section>
+
+        
+    </main>
+
+    <footer>
+        <script>
+let visitas = localStorage.getItem("visitas");
+
+if(visitas == null){
+    visitas = 0;
+}
+
+visitas++;
+
+localStorage.setItem("visitas", visitas);
+
+document.write("Visitas: " + visitas);
+</script>
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Av. de los Emprendedores 404</p>
+                    <p>📞 +52 993 123 4567</p>
+                    <p>✉️ vamoscontodo@gmail.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Aca en la casa de Paraíso/p>
+                    <p>En Tabasco pues, CP 86620</p>
+                    <a href="#">Ver en Google Maps</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Preguntas no tan Frecuentes</a></li>
+                        <li><a href="#">Aviso de Privacidad (aguas)</a></li>
+                        <li><a href="#">Soporte al Cliente</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Heriberto Collado Segura.3 "E". Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="baner.js"></script>
+</body>
+</html>
